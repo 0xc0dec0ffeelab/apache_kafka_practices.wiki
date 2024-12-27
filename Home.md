@@ -1,0 +1,1 @@
+[Running Kafka Without Zookeeper (production ready) PART 1](https://ademahmudf.medium.com/running-kafka-without-zookeeper-production-ready-part-1-dbd0a74fd252)
